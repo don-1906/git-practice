@@ -1,0 +1,23 @@
+[33mcommit 7abe082a5ce3ece86270241bcc317d6c552d54cb[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Ashutosh Shukla <shuklaashu1906@gmail.com>
+Date:   Tue Jun 30 12:09:13 2026 +0530
+
+    first commit
+
+ DE in depth.pdf                                    | Bin [31m0[m -> [32m329706[m bytes
+ Home - Shortcut.lnk                                | Bin [31m0[m -> [32m347[m bytes
+ data.txt                                           |   8 [32m+[m
+ ...ring_project_from_scratch_industry_playbook.pdf | Bin [31m0[m -> [32m697551[m bytes
+ dbconnect.py                                       |  35 [32m++[m
+ first.py                                           | 210 [32m++++++++++[m
+ hello.py                                           |  88 [32m++++[m
+ linear.py                                          |  34 [32m++[m
+ linear_regression.py                               |  70 [32m++++[m
+ practice.csv                                       | 201 [32m+++++++++[m
+ pyspark/setup.py                                   |  84 [32m++++[m
+ pyspark_basics.py                                  | 129 [32m++++++[m
+ test.csv                                           | 301 [32m++++++++++++++[m
+ test.py                                            |   0
+ wordCount.py                                       |  58 [32m+++[m
+ yahoo_finance.csv                                  | 452 [32m+++++++++++++++++++++[m
+ 16 files changed, 1670 insertions(+)
