@@ -1,0 +1,201 @@
+employee_id,first_name,last_name,email,department,hire_date,salary,age,phone,is_active,performance_score,projects_completed
+1001,Sneha,Kumar,sneha.kumar@gmail.com,Sales,2018-02-09,35867.35,17,3585650756,no,80.9,
+1002,Anita,Saxena,anita.saxena@gmail.com,HR,2025-03-22,67994.47,51,2625792787,True,,18
+1003,Amit,Joshi,amit.joshi@gmail.com,,03-29-2019,108771.9,26,,false,84.3,14
+1004,Priya,Verma,priya#verma@gmail.com,HR,,105356.48,57,+91 92266 634277,True,86.1,10
+1005,Kavita,Rao,kavita@rao,Customer Support,2019/09/08,132597.46,,+91 91827 407757,TRUE,95.4,16
+1006,Mohan,Gupta,mohan.gupta@gmail.com,Operations,,71739.23,55,012552-24662,false,,5
+1007,Amit,Dubey,amit.dubey@gmail.com,Sales,,58132.08,35,,no,22.5,37
+1008,Shanti,Joshi,shanti#joshi@gmail.com,Engineering,2023-10-20,33857.17,35,+91-98834-238739,True,35.4,46
+1009,Priya,Singh,priya@singh,HR,2017-05-22,81076.69,37,1420514789,TRUE,48.1,3
+1010,Anita,Agarwal,anita@agarwal,Customer Support,2023/05/24,116313.16,53,017665-85914,true,,33
+1011,Anita,Sharma,anita#sharma@gmail.com,Sales,07-Aug-2025,,58,,,26.1,20
+1012,Meera,Mehta,meera.mehta@gmail.com,Operations,03-29-2021,26164.43,28,055745-19016,TRUE,54.3,41
+1013,Mohan,Kumar,mohan.kumar@gmail.com,Marketing,09/07/2016,117802.09,35,+91-95617-313487,True,82.9,
+1014,Rahul,Reddy,rahul.reddy@gmail.com,,,650487.72,56,066333-26704,true,21.0,6
+1015,Pooja,Yadav,pooja.yadav@gmail.com,Sales,18/09/2023,135177.03,,+91-95442-920391,yes,85.9,29
+1016,Pooja,Chopra,pooja.chopra@gmail.com,Finance,,133044.12,63,+91-98346-519093,True,34.6,27
+1017,Preeti,Pandey,preeti.pandey@gmail.com,Finance,2023-07-06,2351150.33,64,+91-93228-481913,False,66.7,44
+1018,Nisha,Yadav,nisha.yadav@gmail.com,Customer Support,,62618.73,75,+91 93501 636004,TRUE,28.4,39
+1019,Rahul,Patel,rahul.patel@gmail.com,Operations,06/11/2023,2467872.05,51,3472487690,true,86.0,49
+1020,Kavita,Joshi,kavita.joshi@gmail.com,,21-Oct-2025,82057.73,57,,no,74.4,16
+1001,Sneha,Kumar,sneha.kumar@gmail.com,Sales,2018-02-09,35867.35,17,3585650756,no,80.9,
+1022,Meera,Mehta,meera.mehta@gmail.com,Finance,2023/04/16,,42,1594312071,True,33.1,3
+1023,Karan,Saxena,karan.saxena@gmail.com,Engineering,04-Oct-2016,1203517.61,48,+91 94471 557007,true,66.9,46
+1024,Anita,Mishra,anita.mishra@gmail.com,Engineering,13-Dec-2021,1785499.3,25,+91 95529 898207,False,83.2,5
+1025,Ritu,Kumar,ritu#kumar@gmail.com,HR,,,23,+91 93908 232352,True,21.8,49
+1024,Anita,Mishra,anita.mishra@gmail.com,Engineering,13-Dec-2021,1785499.3,25,+91 95529 898207,False,83.2,5
+1027,Shanti,Saxena,shanti#saxena@gmail.com,HR,2026/03/24,145098.45,31,7371573279,True,45.1,36
+1028,Preeti,Agarwal,preeti.agarwal@gmail.com,HR,2024/04/30,67542.36,39,1820581106,no,49.1,5
+1029,Nisha,Joshi,nisha.joshi@gmail.com,HR,22-Jan-2021,118241.93,39,,TRUE,73.9,37
+1030,Mohan,Rao,mohan.rao@gmail.com,Finance,17/01/2023,113502.31,25,+91 94658 592198,no,96.5,30
+1031,Sneha,Patel,sneha#patel@gmail.com,Engineering,31/08/2024,35647.61,48,+91 94871 717113,False,6.0,6
+1032,Karan,Nair,karan#nair@gmail.com,Finance,02-Jun-2024,,,048175-14278,no,,16
+1033,Nitin,Nair,nitin.nair@gmail.com,Sales,22/05/2023,,58,,no,59.8,47
+1034,Rahul,Rao,rahul#rao@gmail.com,Engineering,,120388.63,50,021959-71605,FALSE,85.8,44
+1035,Ritu,Chopra,ritu.chopra@gmail.com,Engineering,2021-04-08,146273.09,22,+91 95927 752878,no,20.4,18
+1036,Deepak,Dubey,deepak.dubey@gmail.com,Finance,29/05/2018,1315981.37,29,+91 94479 535673,no,55.1,38
+1037,Mohan,Reddy,mohan.reddy@gmail.com,Customer Support,22-Jul-2022,1952101.97,64,+91 98903 495533,FALSE,98.1,24
+1038,Meera,Saxena,meera@saxena,,2018/06/17,127593.44,24,8924383984,yes,97.0,50
+1039,Suresh,Verma,suresh.verma@gmail.com,Marketing,10-25-2016,72501.17,53,+91-98864-137642,yes,76.0,6
+1040,Deepak,Gupta,deepak.gupta@gmail.com,Engineering,2022-09-24,43196.22,33,,TRUE,63.8,42
+1001,Sneha,Kumar,sneha.kumar@gmail.com,Sales,2018-02-09,35867.35,17,3585650756,no,80.9,
+1042,Rajesh,Mishra,rajesh.mishra@gmail.com,Sales,2025/07/16,62394.28,51,,FALSE,99.3,42
+1043,Sanjay,Mehta,sanjay@mehta,Engineering,,60774.27,44,5464285982,True,32.7,12
+1044,Vikram,Yadav,vikram.yadav@gmail.com,Operations,20/01/2017,85230.98,43,,FALSE,,16
+1045,Shanti,Singh,shanti.singh@gmail.com,Operations,2019/10/24,38543.26,90,9861449701,true,30.4,6
+1046,Meera,Yadav,meera.yadav@gmail.com,Customer Support,,106865.24,39,068115-68287,True,36.7,41
+1047,Pooja,Sharma,pooja.sharma@gmail.com,Marketing,2016/11/09,104936.61,43,1881351238,FALSE,78.9,17
+1048,Vikram,Reddy,vikram.reddy@gmail.com,Marketing,2018-12-15,123553.94,75,+91 91041 599380,FALSE,10.9,39
+1049,Priya,Pandey,priya.pandey@gmail.com,Engineering,2025/09/07,38495.23,27,026540-46046,yes,53.1,38
+1050,Kavita,Singh,kavita.singh@gmail.com,Finance,2021/07/18,128427.4,42,+91-96992-427704,True,,47
+1006,Mohan,Gupta,mohan.gupta@gmail.com,Operations,,71739.23,55,012552-24662,false,,5
+1052,Sneha,Mehta,sneha.mehta@gmail.com,Engineering,,47552.01,43,,false,45.4,19
+1053,Rahul,Thakur,rahul.thakur@gmail.com,Sales,08-Aug-2024,,49,045804-38255,yes,67.8,33
+1054,Nisha,Sharma,nisha.sharma@gmail.com,Engineering,13/04/2026,42154.35,22,2849649210,,66.8,25
+1055,Priya,Saxena,priya@saxena,Marketing,09-12-2016,113687.37,23,+91-95321-280222,false,40.0,19
+1056,Rahul,Joshi,rahul.joshi@gmail.com,Marketing,01-Jun-2020,68887.47,31,+91-93871-207798,TRUE,62.8,36
+1057,Nitin,Mishra,nitin.mishra@gmail.com,HR,,83615.14,59,+91-90920-469038,FALSE,7.7,5
+1058,Preeti,Rao,preeti.rao@gmail.com,Engineering,28-Apr-2021,84453.63,28,+91 90641 359778,no,61.0,18
+1059,Sanjay,Saxena,sanjay.saxena@gmail.com,Engineering,,36813.24,64,086380-96980,yes,70.9,35
+1060,Sanjay,Verma,sanjay.verma@gmail.com,Marketing,,70324.71,53,+91-93145-337547,,83.5,2
+1001,Sneha,Kumar,sneha.kumar@gmail.com,Sales,2018-02-09,35867.35,17,3585650756,no,80.9,
+1062,Rahul,Rao,rahul.rao@gmail.com,Sales,,45692.4,65,068841-40671,no,19.4,36
+1063,Deepak,Mishra,deepak.mishra@gmail.com,Customer Support,20/07/2024,56250.4,57,+91 92626 386042,,43.7,14
+1064,Deepak,Bansal,deepak.bansal@gmail.com,Customer Support,09-26-2020,71864.08,,1627276995,no,0.5,16
+1065,Karan,Reddy,karan.reddy@gmail.com,Customer Support,02-13-2025,54804.94,26,,false,29.1,
+1066,Pooja,Joshi,pooja.joshi@gmail.com,Marketing,06-30-2020,,54,+91-99079-121322,FALSE,34.5,40
+1067,Sneha,Thakur,sneha.thakur@gmail.com,Engineering,01-Jun-2022,128797.96,52,+91-92986-950916,false,31.6,25
+1068,Shanti,Dubey,shanti.dubey@gmail.com,Finance,02-28-2023,1811462.74,49,+91 98129 825686,FALSE,51.9,46
+1069,Kavita,Patel,kavita.patel@gmail.com,Sales,04-01-2020,107614.9,49,+91 95776 744718,False,79.1,
+1070,Sanjay,Bansal,sanjay.bansal@gmail.com,Sales,07/01/2026,79771.6,63,089310-30111,no,57.4,25
+1071,Rahul,Mehta,rahul.mehta@gmail.com,Sales,08-Oct-2020,57722.08,61,3109688769,no,81.1,20
+1072,Pooja,Patel,pooja.patel@gmail.com,Operations,26/10/2016,104712.5,29,,FALSE,98.3,5
+1073,Amit,Chopra,amit.chopra@gmail.com,,2020/06/21,34218.84,50,7517011632,yes,86.8,33
+1074,Vikram,Chopra,vikram.chopra@gmail.com,Finance,27-Jun-2022,56325.66,30,,TRUE,62.4,21
+1075,Nitin,Sharma,nitin#sharma@gmail.com,Engineering,05-Mar-2019,96517.15,90,+91 96653 411882,True,15.8,29
+1027,Shanti,Saxena,shanti#saxena@gmail.com,HR,2026/03/24,145098.45,31,7371573279,True,45.1,36
+1077,Nitin,Verma,nitin.verma@gmail.com,,10-10-2020,74155.27,59,,true,43.1,46
+1078,Pooja,Agarwal,pooja.agarwal@gmail.com,Finance,21-Apr-2022,81294.3,61,061629-58915,TRUE,50.9,2
+1079,Priya,Reddy,priya.reddy@gmail.com,,11-Sep-2024,141421.09,61,+91-94902-722565,FALSE,11.0,19
+1080,Rajesh,Rao,rajesh.rao@gmail.com,Finance,2018-04-12,103628.16,31,+91 97225 428930,TRUE,20.4,39
+1001,Sneha,Kumar,sneha.kumar@gmail.com,Sales,2018-02-09,35867.35,17,3585650756,no,80.9,
+1082,Ritu,Sharma,ritu.sharma@gmail.com,HR,2018/12/10,46647.8,44,3079537716,False,70.5,31
+1083,Rahul,Dubey,rahul.dubey@gmail.com,Operations,2023-02-21,136970.06,31,+91 94201 883641,false,53.9,44
+1084,Suresh,Reddy,suresh.reddy@gmail.com,Finance,2023-08-25,104743.07,,,TRUE,93.5,30
+1085,Karan,Chopra,karan.chopra@gmail.com,Marketing,20-Jan-2019,131291.64,,062034-74930,true,,6
+1086,Rahul,Chopra,rahul.chopra@gmail.com,,11-Nov-2024,39080.85,38,,yes,51.5,42
+1087,Sneha,Gupta,sneha.gupta@gmail.com,Finance,04-17-2026,58374.29,58,040972-18142,TRUE,50.3,45
+1088,Nisha,Singh,nisha.singh@gmail.com,HR,23/06/2019,44148.2,48,+91-98998-593699,,70.4,36
+1089,Sneha,Sharma,sneha.sharma@gmail.com,Finance,12-Dec-2019,90042.69,59,,true,67.3,1
+1090,Sanjay,Mehta,sanjay.mehta@gmail.com,Marketing,2025/11/10,149265.46,52,+91 96887 492650,no,90.7,43
+1091,Shanti,Reddy,shanti.reddy@gmail.com,Sales,2020/05/05,52836.28,,1986399651,True,,39
+1092,Rajesh,Joshi,rajesh.joshi@gmail.com,Engineering,12-May-2021,55591.77,,3318250726,FALSE,77.3,15
+1093,Nisha,Reddy,nisha.reddy@gmail.com,Customer Support,12-31-2022,,33,,FALSE,40.8,11
+1094,Shanti,Dubey,shanti.dubey@gmail.com,Sales,2017/05/01,145973.27,37,+91 90844 381502,true,18.8,46
+1095,Shanti,Nair,shanti.nair@gmail.com,HR,2022-12-20,117684.4,37,041369-82362,yes,64.9,23
+1096,Mohan,Dubey,mohan.dubey@gmail.com,,10-29-2017,76741.27,31,8387395021,yes,24.6,43
+1097,Rahul,Mehta,rahul.mehta@gmail.com,,14/03/2021,42494.82,56,4636537575,false,,13
+1098,Mohan,Mishra,mohan.mishra@gmail.com,,2018/12/22,,23,9493209128,True,52.4,39
+1099,Mohan,Mehta,mohan.mehta@gmail.com,Customer Support,06-25-2025,55400.99,27,+91-90519-198042,TRUE,,41
+1100,Rahul,Thakur,rahul.thakur@gmail.com,Engineering,16/10/2023,95848.02,65,1141312095,yes,29.9,36
+1022,Meera,Mehta,meera.mehta@gmail.com,Finance,2023/04/16,,42,1594312071,True,33.1,3
+1102,Sanjay,Yadav,sanjay.yadav@gmail.com,Sales,,146790.42,,054642-89320,true,78.4,14
+1103,Pooja,Yadav,pooja.yadav@gmail.com,Customer Support,28-May-2025,34188.34,62,057277-23965,no,27.0,11
+1104,Kavita,Mishra,kavita.mishra@gmail.com,Marketing,2026-01-27,99755.47,40,4346505855,yes,26.9,9
+1105,Amit,Gupta,amit.gupta@gmail.com,,2017-08-04,115112.43,51,061864-53544,no,81.5,38
+1106,Vikram,Chopra,vikram.chopra@gmail.com,Finance,12-29-2020,64892.21,58,6910112521,,76.8,
+1107,Deepak,Nair,deepak.nair@gmail.com,Marketing,2017/03/08,62854.08,49,+91 98755 631221,,,44
+1108,Shanti,Rao,shanti#rao@gmail.com,Finance,,30537.09,47,,,68.8,23
+1109,Sanjay,Mishra,sanjay.mishra@gmail.com,Sales,2022-07-02,140068.44,31,+91 97912 465219,True,69.7,19
+1110,Priya,Singh,priya@singh,HR,2019-02-06,147987.56,32,+91 93022 295440,yes,,12
+1111,Deepak,Thakur,deepak#thakur@gmail.com,Finance,01-23-2024,32820.47,33,024936-44387,yes,58.7,29
+1112,Preeti,Gupta,preeti.gupta@gmail.com,Operations,24-Jun-2019,39732.71,31,6942989052,,28.9,28
+1113,Preeti,Sharma,preeti.sharma@gmail.com,,01/11/2024,88179.75,48,+91-97272-612438,False,28.9,36
+1114,Ritu,Yadav,ritu.yadav@gmail.com,Operations,04-Sep-2017,127826.37,,+91 94877 133796,False,81.7,7
+1115,Meera,Nair,meera.nair@gmail.com,HR,,102018.9,25,088231-80617,False,95.2,43
+1116,Sneha,Reddy,sneha.reddy@gmail.com,Engineering,,56209.66,65,+91-96434-613234,True,75.0,23
+1117,Deepak,Dubey,deepak#dubey@gmail.com,Marketing,2018/03/04,131263.28,49,6448324230,no,89.4,2
+1118,Sneha,Mishra,sneha@mishra,Sales,2021/06/02,,30,+91-94945-266699,FALSE,64.9,
+1119,Nisha,Joshi,nisha#joshi@gmail.com,Marketing,10/05/2026,53273.86,75,+91-91975-542828,True,36.8,24
+1120,Vikram,Reddy,vikram@reddy,Engineering,,51631.93,61,+91 96291 468611,FALSE,24.8,15
+1001,Sneha,Kumar,sneha.kumar@gmail.com,Sales,2018-02-09,35867.35,17,3585650756,no,80.9,
+1122,Shanti,Rao,shanti.rao@gmail.com,Engineering,,100865.86,63,+91 91847 352792,True,97.8,20
+1123,Vikram,Agarwal,vikram.agarwal@gmail.com,HR,,148420.78,22,+91 98209 904373,yes,8.2,39
+1124,Vikram,Mehta,vikram@mehta,Marketing,19/08/2020,65843.79,63,+91 94005 190400,True,60.9,47
+1125,Anita,Singh,anita@singh,Sales,2018-07-02,90375.67,32,+91 95488 946313,False,26.3,40
+1006,Mohan,Gupta,mohan.gupta@gmail.com,Operations,,71739.23,55,012552-24662,false,,5
+1127,Shanti,Saxena,shanti.saxena@gmail.com,HR,2023-04-29,109165.71,,+91-93656-943409,,36.9,50
+1128,Nisha,Rao,nisha.rao@gmail.com,,14/09/2017,124496.69,23,053911-10191,True,98.3,3
+1129,Vikram,Mehta,vikram@mehta,Finance,19-Nov-2016,82307.25,54,+91 99303 165308,TRUE,26.1,25
+1130,Rahul,Verma,rahul.verma@gmail.com,Finance,03-Nov-2024,81195.84,44,044735-25717,true,85.7,45
+1131,Meera,Bansal,meera#bansal@gmail.com,Operations,14/06/2023,,57,2984460654,TRUE,40.1,41
+1132,Amit,Thakur,amit.thakur@gmail.com,Marketing,2026-02-14,126162.33,43,+91 99402 554197,no,,11
+1133,Pooja,Nair,pooja.nair@gmail.com,,17/06/2016,,40,+91 96275 243902,false,79.7,34
+1134,Rajesh,Agarwal,rajesh.agarwal@gmail.com,,05-Jul-2022,47476.98,39,9553561889,True,24.1,50
+1135,Priya,Joshi,priya.joshi@gmail.com,Customer Support,22/05/2022,125776.28,23,083807-34672,TRUE,9.0,14
+1136,Rajesh,Pandey,rajesh.pandey@gmail.com,Finance,28/04/2017,125303.06,31,024538-78982,yes,33.7,10
+1137,Kavita,Dubey,kavita.dubey@gmail.com,HR,,63352.9,22,,false,10.4,21
+1138,Amit,Joshi,amit.joshi@gmail.com,Marketing,,66968.68,,+91-93435-361662,true,73.3,26
+1139,Ritu,Agarwal,ritu.agarwal@gmail.com,,10-Jul-2017,45332.06,40,+91-90328-434198,,97.8,39
+1140,Ritu,Kumar,ritu.kumar@gmail.com,Customer Support,2024-08-09,48748.03,56,,,15.4,27
+1001,Sneha,Kumar,sneha.kumar@gmail.com,Sales,2018-02-09,35867.35,17,3585650756,no,80.9,
+1142,Amit,Chopra,amit.chopra@gmail.com,,2024-02-17,,27,062096-71727,True,38.8,24
+1143,Pooja,Gupta,pooja.gupta@gmail.com,,01/06/2023,43891.33,64,+91 99070 163946,,53.6,30
+1144,Nitin,Joshi,nitin#joshi@gmail.com,Engineering,26-Sep-2020,109691.86,50,+91-92832-275284,yes,82.3,38
+1145,Suresh,Verma,suresh.verma@gmail.com,Marketing,2025/05/23,132078.02,22,,True,56.3,18
+1146,Shanti,Bansal,shanti.bansal@gmail.com,,14-Dec-2019,75371.74,47,072287-45203,False,84.3,43
+1147,Sneha,Joshi,sneha.joshi@gmail.com,,09-08-2017,105694.35,48,,yes,85.1,1
+1148,Anita,Nair,anita.nair@gmail.com,Engineering,2023-07-28,113079.24,54,+91 93963 490559,no,87.0,22
+1149,Pooja,Gupta,pooja.gupta@gmail.com,Marketing,2023-03-04,96532.26,63,+91-93688-810614,no,64.7,0
+1150,Meera,Mehta,meera.mehta@gmail.com,Operations,2021/08/13,52276.13,61,,False,10.8,17
+1027,Shanti,Saxena,shanti#saxena@gmail.com,HR,2026/03/24,145098.45,31,7371573279,True,45.1,36
+1152,Rahul,Joshi,rahul.joshi@gmail.com,,11-01-2018,130079.84,28,+91-97713-234159,false,74.4,50
+1153,Rahul,Bansal,rahul.bansal@gmail.com,Marketing,2021-02-02,143037.62,54,017086-29762,yes,89.3,9
+1154,Rahul,Gupta,rahul.gupta@gmail.com,Sales,,,32,+91 97105 764259,yes,47.7,
+1155,Shanti,Nair,shanti.nair@gmail.com,HR,17-Nov-2017,103335.87,44,+91-95113-235193,true,29.1,38
+1156,Mohan,Verma,mohan.verma@gmail.com,Sales,2022/07/11,143510.54,36,5230025371,True,65.1,
+1157,Suresh,Yadav,suresh.yadav@gmail.com,Engineering,2018-12-11,1879499.5,57,+91 90152 415743,True,27.0,8
+1158,Kavita,Singh,kavita.singh@gmail.com,Operations,2025-02-02,122244.86,44,+91 93402 821634,FALSE,1.3,7
+1159,Nitin,Dubey,nitin#dubey@gmail.com,Marketing,,53895.04,51,015170-48085,yes,9.5,2
+1160,Rajesh,Reddy,rajesh.reddy@gmail.com,HR,17-Jun-2021,71577.77,47,8884307306,true,84.4,37
+1001,Sneha,Kumar,sneha.kumar@gmail.com,Sales,2018-02-09,35867.35,17,3585650756,no,80.9,
+1162,Ritu,Thakur,ritu.thakur@gmail.com,Customer Support,08-18-2017,134993.78,52,067761-16025,true,67.8,36
+1163,Nitin,Joshi,nitin.joshi@gmail.com,HR,18-Jul-2020,79105.99,64,+91 98283 990079,no,7.5,15
+1164,Rahul,Mehta,rahul@mehta,Finance,,34853.82,27,+91 90291 207629,yes,,5
+1165,Preeti,Rao,preeti.rao@gmail.com,Finance,,128163.87,43,8117478955,true,83.0,18
+1166,Shanti,Pandey,shanti.pandey@gmail.com,Sales,05/11/2020,76151.34,29,,True,45.1,32
+1167,Vikram,Dubey,vikram@dubey,Engineering,2020/02/29,88541.61,59,023573-60778,,41.9,44
+1168,Meera,Mehta,meera.mehta@gmail.com,Operations,16/04/2021,135804.61,57,037487-91810,TRUE,65.0,32
+1169,Shanti,Verma,shanti.verma@gmail.com,,31-Oct-2019,109280.44,49,+91-90209-648122,false,78.6,43
+1170,Suresh,Reddy,suresh.reddy@gmail.com,Operations,30-Jan-2024,,65,+91-99205-335203,yes,95.7,20
+1171,Shanti,Sharma,shanti@sharma,Operations,03-Feb-2024,80382.98,63,6126033644,,4.1,16
+1172,Vikram,Gupta,vikram.gupta@gmail.com,HR,,2357256.48,62,7657887271,,,26
+1173,Shanti,Yadav,shanti.yadav@gmail.com,Finance,12-05-2018,143788.53,57,068414-41502,yes,94.5,34
+1174,Nisha,Kumar,nisha.kumar@gmail.com,HR,07-Aug-2020,2296563.22,28,+91 93492 818699,True,82.9,47
+1175,Kavita,Patel,kavita.patel@gmail.com,,04-30-2018,,38,060860-69129,true,11.8,
+1025,Ritu,Kumar,ritu#kumar@gmail.com,HR,,,23,+91 93908 232352,True,21.8,49
+1177,Pooja,Kumar,pooja.kumar@gmail.com,Marketing,2025-11-24,93440.68,44,+91-93469-532699,TRUE,56.7,
+1178,Shanti,Mishra,shanti#mishra@gmail.com,Marketing,2023-07-23,143942.49,37,035362-51652,False,15.2,20
+1179,Kavita,Gupta,kavita@gupta,Finance,22/07/2017,59584.98,43,7207765221,True,85.9,34
+1180,Karan,Mehta,karan.mehta@gmail.com,Marketing,27-Feb-2026,97362.6,24,,False,50.1,23
+1001,Sneha,Kumar,sneha.kumar@gmail.com,Sales,2018-02-09,35867.35,17,3585650756,no,80.9,
+1182,Mohan,Kumar,mohan.kumar@gmail.com,Sales,16-Nov-2017,95794.66,31,073916-40375,false,,50
+1183,Pooja,Agarwal,pooja.agarwal@gmail.com,Engineering,,90171.61,38,,True,37.6,33
+1184,Sanjay,Bansal,sanjay.bansal@gmail.com,,2019-08-05,45700.73,35,088908-25509,True,47.9,10
+1185,Kavita,Kumar,kavita.kumar@gmail.com,Sales,,43358.14,55,+91 91404 327114,no,17.1,38
+1186,Vikram,Thakur,vikram.thakur@gmail.com,Operations,,99566.67,,+91 98564 628859,TRUE,17.7,38
+1187,Priya,Yadav,priya.yadav@gmail.com,,22/12/2018,25150.03,49,+91 93759 941272,yes,80.5,44
+1188,Nitin,Singh,nitin.singh@gmail.com,Finance,2016-09-25,76080.84,22,095792-36924,True,65.2,34
+1189,Kavita,Thakur,kavita.thakur@gmail.com,Customer Support,25/11/2017,85308.47,38,8325043570,no,94.9,32
+1190,Sanjay,Verma,sanjay.verma@gmail.com,Engineering,2024/07/25,682177.17,49,+91 99978 139589,yes,52.1,38
+1191,Priya,Gupta,priya.gupta@gmail.com,Finance,,49343.31,36,+91-92776-806765,False,35.3,37
+1192,Karan,Pandey,karan@pandey,Marketing,10-May-2025,139376.12,39,069606-62947,TRUE,10.6,18
+1193,Rahul,Singh,rahul.singh@gmail.com,Operations,2018/08/01,121245.9,51,+91 94224 170835,false,23.0,22
+1194,Mohan,Yadav,mohan@yadav,Operations,08-02-2023,127634.34,52,7759044245,false,87.3,12
+1195,Meera,Rao,meera.rao@gmail.com,Marketing,,25827.96,52,,False,75.0,33
+1196,Kavita,Dubey,kavita#dubey@gmail.com,HR,,40046.02,22,,False,26.3,39
+1197,Rahul,Bansal,rahul.bansal@gmail.com,Customer Support,07-05-2018,81341.12,65,+91-93744-953740,TRUE,13.4,40
+1198,Mohan,Yadav,mohan.yadav@gmail.com,Operations,22-Jul-2023,697949.6,38,068963-53864,,81.0,26
+1199,Sneha,Bansal,sneha.bansal@gmail.com,Finance,25-Nov-2019,147421.64,54,8458323087,TRUE,92.9,39
+1200,Nitin,Agarwal,nitin#agarwal@gmail.com,Sales,07/07/2022,113804.19,50,+91-95950-884225,TRUE,66.2,44
