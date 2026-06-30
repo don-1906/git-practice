@@ -208,3 +208,5 @@ df=pd.read_csv("yahoo_finance.csv")
 
     # df.dropna()#drop rows with null values
     # df.fillna(0) #fill null values with 0
+
+#git just testing 
